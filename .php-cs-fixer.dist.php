@@ -6,6 +6,7 @@ use PhpCsFixer\Finder;
 $config = Config::php8x2();
 
 return $config
+	->setUnsupportedPhpVersionAllowed(true)
 	->setRules(
 		[
 			...$config->getRules(),
